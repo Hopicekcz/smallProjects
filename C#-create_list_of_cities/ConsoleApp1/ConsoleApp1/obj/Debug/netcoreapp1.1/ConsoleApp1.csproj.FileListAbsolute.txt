@@ -1,0 +1,18 @@
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.deps.json
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.runtimeconfig.json
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.runtimeconfig.dev.json
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\obj\Debug\netcoreapp1.1\ConsoleApp1.csprojResolveAssemblyReference.cache
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\obj\Debug\netcoreapp1.1\ConsoleApp1.AssemblyInfo.cs
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.dll
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.pdb
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\obj\Debug\netcoreapp1.1\ConsoleApp1.dll
+R:\VAP\VAP ukoly\C# 3\ConsoleApp1\ConsoleApp1\obj\Debug\netcoreapp1.1\ConsoleApp1.pdb
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.deps.json
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.runtimeconfig.json
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.runtimeconfig.dev.json
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.dll
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\bin\Debug\netcoreapp1.1\ConsoleApp1.pdb
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\obj\Debug\netcoreapp1.1\ConsoleApp1.csprojResolveAssemblyReference.cache
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\obj\Debug\netcoreapp1.1\ConsoleApp1.AssemblyInfo.cs
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\obj\Debug\netcoreapp1.1\ConsoleApp1.dll
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL3\ConsoleApp1\ConsoleApp1\obj\Debug\netcoreapp1.1\ConsoleApp1.pdb

@@ -1,0 +1,13 @@
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\bin\Debug\netcoreapp1.1\CS-UKOL1.deps.json
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\bin\Debug\netcoreapp1.1\CS-UKOL1.runtimeconfig.json
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\bin\Debug\netcoreapp1.1\CS-UKOL1.runtimeconfig.dev.json
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\obj\Debug\netcoreapp1.1\CS-UKOL1.AssemblyInfo.cs
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\bin\Debug\netcoreapp1.1\CS-UKOL1.dll
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\bin\Debug\netcoreapp1.1\CS-UKOL1.pdb
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\obj\Debug\netcoreapp1.1\CS-UKOL1.dll
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\obj\Debug\netcoreapp1.1\CS-UKOL1.pdb
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\obj\Debug\netcoreapp1.1\CS-UKOL1.csproj.AssemblyReference.cache
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\obj\Debug\netcoreapp1.1\CS-UKOL1.GeneratedMSBuildEditorConfig.editorconfig
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\obj\Debug\netcoreapp1.1\CS-UKOL1.AssemblyInfoInputs.cache
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\obj\Debug\netcoreapp1.1\CS-UKOL1.csproj.CoreCompileInputs.cache
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL1\CS-UKOL1\CS-UKOL1\obj\Debug\netcoreapp1.1\CS-UKOL1.genruntimeconfig.cache

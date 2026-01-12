@@ -1,0 +1,18 @@
+R:\VAP\VAP ukoly\C# 5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+R:\VAP\VAP ukoly\C# 5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+R:\VAP\VAP ukoly\C# 5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+R:\VAP\VAP ukoly\C# 5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csprojResolveAssemblyReference.cache
+R:\VAP\VAP ukoly\C# 5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+R:\VAP\VAP ukoly\C# 5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\dominik.zatko\Downloads\2E-VAP-2324-Ondrej-Sefcik-master\C# 5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csprojResolveAssemblyReference.cache
+C:\Users\dominik.zatko\Downloads\2E-VAP-2324-Ondrej-Sefcik-master\C# 5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\dominik.zatko\Downloads\2E-VAP-2324-Ondrej-Sefcik-master\C# 5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\dominik.zatko\Downloads\2E-VAP-2324-Ondrej-Sefcik-master\C# 5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\dominik.zatko\Downloads\2E-VAP-2324-Ondrej-Sefcik-master\C# 5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\dominik.zatko\Downloads\2E-VAP-2324-Ondrej-Sefcik-master\C# 5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL5\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csprojResolveAssemblyReference.cache
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+R:\VAP\2E-VAP-2324-Dominik-Zatko-main\C#-UKOL5\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

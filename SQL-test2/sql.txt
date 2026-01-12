@@ -1,0 +1,35 @@
+CREATE TABLE Ucitele (
+    RodneCislo int PRIMARY KEY,
+    Jmeno varchar(20) NOT NULL,
+    Prijmeni varchar(20) NOT NULL,
+    Kvalifikace varchar(20) NOT NULL
+);
+
+
+CREATE TABLE Tridy (
+    RodneCisloTridniho INT,
+    NazevTridy varchar(3) PRIMARY KEY,
+    mistnost varchar(20) NOT NULL,
+    FOREIGN KEY (RodneCisloTridniho) REFERENCES Ucitele(RodneCislo)
+);
+
+CREATE TABLE Zaci (
+    RodneCislo int PRIMARY KEY,
+    Jmeno varchar(20) NOT NULL,
+    Prijmeni varchar(20) NOT NULL,
+    trida varchar(20) NOT NULL,
+    FOREIGN KEY (trida) REFERENCES Tridy(NazevTridy)
+);
+
+
+
+INSERT INTO Ucitele (RodneCislo, Jmeno, Prijmeni, Kvalifikace) values (0202025678, "Luděk", "Fiala", "Magistr");
+
+INSERT INTO Tridy (NazevTridy, RodneCisloTridniho, mistnost) values ("2.E", 0202025678, "u2e");
+
+INSERT INTO Zaci (RodneCislo, Jmeno, Prijmeni, trida) values (0101011234, "Jan", "Novák", "2.E");
+
+SELECT Zaci.Jmeno, Zaci.Prijmeni, Tridy.NazevTridy, Ucitele.Jmeno AS TridniUcitelJmeno, Ucitele.Prijmeni AS TridniUcitelPrijmeni
+FROM Zaci
+JOIN Tridy ON Zaci.trida = Tridy.NazevTridy
+JOIN Ucitele ON Tridy.RodneCisloTridniho = Ucitele.RodneCislo
